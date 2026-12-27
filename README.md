@@ -2,7 +2,7 @@
 
 Official desktop downloads for F Prime.
 
-Start a timer, name it, and track your focus across devices. F Prime also includes meal tracking and desktop Pets, with sleep tracking coming soon.
+Record study timelapses, share with friends, lock in together
 
 ## Download
 warning: windows is outdated right now
