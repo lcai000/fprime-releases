@@ -5,11 +5,11 @@ Official desktop downloads for F Prime.
 Record study timelapses, share with friends, lock in together
 
 ## Download
-warning: windows is outdated right now
+
 | Platform | Version | Download |
 | --- | --- | --- |
 | macOS (Apple Silicon) | **v0.1.3** | [Download DMG](https://github.com/lcai000/fprime-releases/releases/download/v0.1.3/F.Prime_0.1.3_aarch64.dmg) |
-| Windows (x64 preview) | v0.1.0 | [Download installer](https://github.com/lcai000/fprime-releases/releases/download/v0.1.0-windows-preview/F.Prime_0.1.0_x64-setup.exe) |
+| Windows (x64 preview) | **v0.1.3** | [Download installer](https://github.com/lcai000/fprime-releases/releases/download/v0.1.3-windows-preview/F.Prime_0.1.3_x64-setup.exe) |
 
 [View all releases](https://github.com/lcai000/fprime-releases/releases) · [F Prime website](https://fprime.app/download)
 
@@ -23,7 +23,7 @@ warning: windows is outdated right now
 
 The macOS app is signed with a Developer ID and notarized by Apple.
 
-### Windows (currently outdated!)
+### Windows
 
 Download and run the installer. The Windows preview is not code-signed yet, so Windows SmartScreen may show a warning. Select **More info**, then **Run anyway** to continue.
 
