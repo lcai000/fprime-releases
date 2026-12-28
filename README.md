@@ -8,7 +8,7 @@ Record study timelapses, share with friends, lock in together
 
 | Platform | Version | Download |
 | --- | --- | --- |
-| macOS (Apple Silicon) | **v0.1.4** | [Download DMG](https://github.com/lcai000/fprime-releases/releases/download/v0.1.4/F.Prime_0.1.4_aarch64.dmg) |
+| macOS (Apple Silicon) | **v0.1.5** | [Download DMG](https://github.com/lcai000/fprime-releases/releases/download/v0.1.5/F.Prime_0.1.5_aarch64.dmg) |
 | Windows (x64 preview) | **v0.1.4** | [Download installer](https://github.com/lcai000/fprime-releases/releases/download/v0.1.4-windows-preview/F.Prime_0.1.4_x64-setup.exe) |
 
 [View all releases](https://github.com/lcai000/fprime-releases/releases) · [F Prime website](https://fprime.app/download)
@@ -29,14 +29,14 @@ Download and run the installer. The Windows preview is not code-signed yet, so W
 
 ## Latest macOS release
 
-**F Prime v0.1.4** includes:
+**F Prime v0.1.5** includes:
 
-- A redesigned desktop app with a new light mode
-- A camera that is easier to find
-- History that hides activity shorter than a minute
-- In-app updates for future versions
+- Focus reminders now learn from your timer when to speak up and when to stay quiet. You can turn them off, or limit them to one a day.
+- Choose which reminders you get: streaks and personal bests, weekly recaps, and how much personal detail they show.
+- Quiet hours now cover focus and friend notifications.
+- To-do and weekly reminders keep their schedule after you close Settings.
 
-If you have v0.1.3 or earlier on your Mac, download v0.1.4 once and drag it into **Applications**, replacing the old app. Later Mac versions will be offered inside F Prime.
+If you have v0.1.3 or earlier on your Mac, download v0.1.5 once and drag it into **Applications**, replacing the old app. Later Mac versions will be offered inside F Prime.
 
 ## Support
 
