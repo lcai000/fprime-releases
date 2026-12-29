@@ -9,7 +9,7 @@ Record study timelapses, share with friends, lock in together
 | Platform | Version | Download |
 | --- | --- | --- |
 | macOS (Apple Silicon) | **v0.1.5** | [Download DMG](https://github.com/lcai000/fprime-releases/releases/download/v0.1.5/F.Prime_0.1.5_aarch64.dmg) |
-| Windows (x64 preview) | **v0.1.4** | [Download installer](https://github.com/lcai000/fprime-releases/releases/download/v0.1.4-windows-preview/F.Prime_0.1.4_x64-setup.exe) |
+| Windows (x64 preview) | **v0.1.5** | [Download installer](https://github.com/lcai000/fprime-releases/releases/download/v0.1.5-windows-preview/F.Prime_0.1.5_x64-setup.exe) |
 
 [View all releases](https://github.com/lcai000/fprime-releases/releases) · [F Prime website](https://fprime.app/download)
 
